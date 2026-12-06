@@ -11,6 +11,16 @@ const nextConfig = {
       },
     },
   },
+
+  // ছবি লোড করার পারমিশন যোগ করা হলো
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "i.ibb.co",
+      },
+    ],
+  },
 };
 
 export default nextConfig;
